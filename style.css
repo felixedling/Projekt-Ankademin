@@ -55,4 +55,6 @@ h2 {
 
 #darkMode {
     margin-right: 30px;
+    background-color: black;
+    color: white;
 }
